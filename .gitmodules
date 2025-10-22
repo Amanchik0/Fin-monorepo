@@ -1,0 +1,6 @@
+[submodule "fin-core"]
+	path = fin-core
+	url = git@github.com:Amanchik0/Fin-core.git
+[submodule "fin-auth"]
+	path = fin-auth
+	url = git@github.com:Amanchik0/Fin-auth.git
